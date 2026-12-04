@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090611">
+  <title>For Lihaww ✦ A Birthday Universe</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div id="petal-layer" aria-hidden="true"></div>
+
+  <div id="intro" class="intro-screen">
+    <div class="intro-card">
+      <p class="eyebrow">A PRIVATE LITTLE UNIVERSE</p>
+      <div class="intro-orbit">✦</div>
+      <h1>For <span>Lihaww</span></h1>
+      <p class="intro-copy">
+        A little journey made with care, memories, games and surprises.
+      </p>
+      <p class="intro-sign">From Arhuu, for Lihaww</p>
+      <button id="startBtn" class="primary-btn">
+        Enter the magic <span>✧</span>
+      </button>
+      <p class="tiny-note">Turn your sound on for the full experience</p>
+    </div>
+  </div>
+
+  <header class="topbar hidden" id="topbar">
+    <div class="brand">✦ <span>LIHAWW</span> UNIVERSE</div>
+    <div class="progress-wrap">
+      <div id="progressFill"></div>
+    </div>
+    <div id="pageCount" class="page-count">01 / 30</div>
+  </header>
+
+  <main id="journey" class="hidden">
+    <section class="scene-layout">
+      <div class="visual-panel">
+        <div class="visual-label" id="visualLabel">A LITTLE MAGIC</div>
+        <div id="three-stage"></div>
+        <div class="visual-hint" id="visualHint">
+          Move your pointer to explore ✦
+        </div>
+        <div class="scene-glow"></div>
+      </div>
+
+      <article class="content-panel">
+        <p class="eyebrow" id="pageEyebrow">CHAPTER 01</p>
+        <h2 id="pageTitle">A universe made for you</h2>
+        <p class="lead" id="pageLead"></p>
+        <div id="pageBody" class="page-body"></div>
+        <div id="pageAction" class="page-action"></div>
+        <div class="signature">
+          With warm wishes <span>— Arhuu</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="memory-strip" id="memoryStrip"></section>
+  </main>
+
+  <nav id="nav" class="bottom-nav hidden">
+    <button id="prevBtn" class="ghost-btn">← Previous</button>
+    <div class="nav-dots" id="navDots"></div>
+    <button id="nextBtn" class="primary-btn">Continue →</button>
+  </nav>
+
+  <audio id="music" preload="auto"></audio>
+  <div id="toast" class="toast" role="status"></div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
